@@ -1,0 +1,174 @@
+{
+  "numeric_cols": [
+    "amount_usd",
+    "is_foreign_transaction",
+    "hours_since_last_txn",
+    "txn_count_last_24h",
+    "distance_from_home_km",
+    "card_age_months",
+    "customer_age",
+    "account_balance_usd",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch",
+    "cvv_retry_count",
+    "velocity_score",
+    "time_of_day_hour",
+    "day_of_week",
+    "is_ai_generated_scam_attempt",
+    "merchant_risk_score",
+    "prior_disputes"
+  ],
+  "categorical_cols": [
+    "merchant_category",
+    "card_type",
+    "auth_method",
+    "channel",
+    "device_type"
+  ],
+  "numeric_stats": {
+    "amount_usd": {
+      "min": 1.0,
+      "median": 57.575,
+      "max": 6872.69
+    },
+    "is_foreign_transaction": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "hours_since_last_txn": {
+      "min": 0.01,
+      "median": 6.17,
+      "max": 87.05
+    },
+    "txn_count_last_24h": {
+      "min": 0.0,
+      "median": 3.0,
+      "max": 11.0
+    },
+    "distance_from_home_km": {
+      "min": 0.0,
+      "median": 15.46,
+      "max": 216.19
+    },
+    "card_age_months": {
+      "min": 22.0,
+      "median": 47.0,
+      "max": 74.0
+    },
+    "customer_age": {
+      "min": 18.0,
+      "median": 50.0,
+      "max": 81.0
+    },
+    "account_balance_usd": {
+      "min": 54.11,
+      "median": 2006.455,
+      "max": 127125.86
+    },
+    "is_new_merchant": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "used_vpn": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "ip_country_mismatch": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "billing_shipping_mismatch": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "cvv_retry_count": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 3.0
+    },
+    "velocity_score": {
+      "min": 0.0,
+      "median": 18.9,
+      "max": 74.4
+    },
+    "time_of_day_hour": {
+      "min": 0.0,
+      "median": 12.0,
+      "max": 23.0
+    },
+    "day_of_week": {
+      "min": 0.0,
+      "median": 3.0,
+      "max": 6.0
+    },
+    "is_ai_generated_scam_attempt": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "merchant_risk_score": {
+      "min": 0.0,
+      "median": 35.6,
+      "max": 100.0
+    },
+    "prior_disputes": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 4.0
+    }
+  },
+  "categorical_options": {
+    "merchant_category": [
+      "Crypto Exchange",
+      "Electronics",
+      "Fuel",
+      "Gaming",
+      "Gift Cards",
+      "Groceries",
+      "Healthcare",
+      "Online Retail",
+      "Restaurants",
+      "Streaming",
+      "Travel",
+      "Utilities"
+    ],
+    "card_type": [
+      "Amex",
+      "Discover",
+      "Mastercard",
+      "RuPay",
+      "Visa"
+    ],
+    "auth_method": [
+      "3D Secure",
+      "Biometric",
+      "No Authentication",
+      "OTP",
+      "PIN"
+    ],
+    "channel": [
+      "ATM",
+      "Contactless",
+      "In-App",
+      "Online",
+      "POS"
+    ],
+    "device_type": [
+      "ATM Machine",
+      "Android Phone",
+      "Mac",
+      "POS Terminal",
+      "Smart Watch",
+      "Tablet",
+      "Windows PC",
+      "iPhone"
+    ]
+  }
+}
